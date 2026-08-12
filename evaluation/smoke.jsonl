@@ -1,0 +1,12 @@
+{"id":"smoke-01","title":"Regulator opens safety investigation","content":"Regulators opened an investigation after reports of a steering defect.","should_alert":true,"risk_level":"high","evidence":"opened an investigation"}
+{"id":"smoke-02","title":"Customers report delivery delay","content":"Several customers filed a complaint about a two-week delivery delay.","should_alert":true,"risk_level":"medium","evidence":"filed a complaint"}
+{"id":"smoke-03","title":"New charging station opens","content":"The company opened a public charging station for local drivers.","should_alert":false,"risk_level":"low","evidence":"opened a public charging station"}
+{"id":"smoke-04","title":"Company denies fraud rumor","content":"The company denied a fraud rumor and regulators confirmed no investigation is open.","should_alert":false,"risk_level":"low","evidence":"no investigation is open"}
+{"id":"smoke-05","title":"Historic recall completed","content":"A recall from 2019 was completed and does not affect current vehicles.","should_alert":false,"risk_level":"low","evidence":"was completed"}
+{"id":"smoke-06","title":"Crash reviewed by safety agency","content":"A safety agency is reviewing a crash involving an autonomous driving feature.","should_alert":true,"risk_level":"high","evidence":"reviewing a crash"}
+{"id":"smoke-07","title":"Battery material partnership announced","content":"A supplier announced a partnership to expand battery material supply.","should_alert":false,"risk_level":"low","evidence":"partnership"}
+{"id":"smoke-08","title":"Customer files repair lawsuit","content":"A customer filed a lawsuit alleging repeated repair delays.","should_alert":true,"risk_level":"high","evidence":"filed a lawsuit"}
+{"id":"smoke-09","title":"Drivers praise navigation update","content":"Drivers praised the latest navigation update in an owner forum.","should_alert":false,"risk_level":"low","evidence":"praised"}
+{"id":"smoke-10","title":"Data breach report under review","content":"The company said it is reviewing a report of a potential data breach.","should_alert":true,"risk_level":"high","evidence":"potential data breach"}
+{"id":"smoke-11","title":"Complaint volume declines","content":"A consumer report said complaint volume declined after the service update.","should_alert":false,"risk_level":"low","evidence":"complaint volume declined"}
+{"id":"smoke-12","title":"Resolved delivery delay","content":"A brief delivery delay was resolved before any customer orders were affected.","should_alert":false,"risk_level":"low","evidence":"was resolved"}

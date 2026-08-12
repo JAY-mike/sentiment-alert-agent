@@ -1,0 +1,377 @@
+{
+  "count": 40,
+  "precision": 0.9412,
+  "recall": 0.8,
+  "f1": 0.8649,
+  "risk_level_accuracy": 0.775,
+  "evidence_source_exact_rate": 1.0,
+  "evidence_gold_match_rate": 0.0,
+  "llm_fallback_count": 2,
+  "average_latency_ms": 3691.4,
+  "total_tokens": 16596,
+  "predictions": [
+    {
+      "id": "en-01",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "The transport regulator opened an investigation after drivers reported a steering defect.",
+      "latency_ms": 3974,
+      "total_tokens": 465,
+      "used_fallback": false
+    },
+    {
+      "id": "en-02",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "recall covering 120,000 vehicles because of a battery fault",
+      "latency_ms": 2943,
+      "total_tokens": 378,
+      "used_fallback": false
+    },
+    {
+      "id": "en-03",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "Customers filed a lawsuit alleging repeated repair delays and unsafe service practices.",
+      "latency_ms": 3225,
+      "total_tokens": 394,
+      "used_fallback": false
+    },
+    {
+      "id": "en-04",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "A safety agency is reviewing a crash involving the driver-assistance feature.",
+      "latency_ms": 2929,
+      "total_tokens": 358,
+      "used_fallback": false
+    },
+    {
+      "id": "en-05",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "potential data breach affecting customer contact details",
+      "latency_ms": 2681,
+      "total_tokens": 324,
+      "used_fallback": false
+    },
+    {
+      "id": "en-06",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "alleged fraud in sales financing documents",
+      "latency_ms": 3489,
+      "total_tokens": 434,
+      "used_fallback": false
+    },
+    {
+      "id": "en-07",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "Workers began a protest outside the factory, delaying outbound vehicle shipments.",
+      "latency_ms": 3188,
+      "total_tokens": 368,
+      "used_fallback": false
+    },
+    {
+      "id": "en-08",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "Owners report delivery delay",
+      "latency_ms": 3208,
+      "total_tokens": 0,
+      "used_fallback": true
+    },
+    {
+      "id": "en-09",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "Quarterly sales declined in the regional market",
+      "latency_ms": 7523,
+      "total_tokens": 511,
+      "used_fallback": false
+    },
+    {
+      "id": "en-10",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "acknowledged a repair delay",
+      "latency_ms": 5874,
+      "total_tokens": 525,
+      "used_fallback": false
+    },
+    {
+      "id": "en-11",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "A new partnership will open additional charging stations to local drivers.",
+      "latency_ms": 4054,
+      "total_tokens": 353,
+      "used_fallback": false
+    },
+    {
+      "id": "en-12",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "does not affect current vehicles",
+      "latency_ms": 5093,
+      "total_tokens": 466,
+      "used_fallback": false
+    },
+    {
+      "id": "en-13",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "The company denied a fraud rumor",
+      "latency_ms": 4549,
+      "total_tokens": 682,
+      "used_fallback": false
+    },
+    {
+      "id": "en-14",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "Drivers praised the latest navigation update in an owner forum.",
+      "latency_ms": 2662,
+      "total_tokens": 342,
+      "used_fallback": false
+    },
+    {
+      "id": "en-15",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "A supplier announced a partnership to expand battery material supply.",
+      "latency_ms": 2405,
+      "total_tokens": 334,
+      "used_fallback": false
+    },
+    {
+      "id": "en-16",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "complaint volume declined after the service update",
+      "latency_ms": 2947,
+      "total_tokens": 414,
+      "used_fallback": false
+    },
+    {
+      "id": "en-17",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "routine software update",
+      "latency_ms": 3472,
+      "total_tokens": 485,
+      "used_fallback": false
+    },
+    {
+      "id": "en-18",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "no data breach",
+      "latency_ms": 3480,
+      "total_tokens": 474,
+      "used_fallback": false
+    },
+    {
+      "id": "en-19",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "The regulator said a viral recall notice was unrelated to the company.",
+      "latency_ms": 7198,
+      "total_tokens": 632,
+      "used_fallback": false
+    },
+    {
+      "id": "en-20",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "all scheduled deliveries were completed on time this quarter",
+      "latency_ms": 2129,
+      "total_tokens": 333,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-01",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "监管部门已对该车型展开调查",
+      "latency_ms": 2939,
+      "total_tokens": 402,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-02",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "因电池管理系统存在隐患，企业宣布召回十二万辆汽车。",
+      "latency_ms": 2142,
+      "total_tokens": 267,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-03",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "消费者就维修问题提起诉讼",
+      "latency_ms": 2130,
+      "total_tokens": 0,
+      "used_fallback": true
+    },
+    {
+      "id": "zh-04",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "辅助驾驶事故接受调查",
+      "latency_ms": 1886,
+      "total_tokens": 264,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-05",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "客户联系信息疑似数据泄露",
+      "latency_ms": 2660,
+      "total_tokens": 332,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-06",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "销售合同存在欺诈",
+      "latency_ms": 1879,
+      "total_tokens": 278,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-07",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "员工在工厂外发起抗议",
+      "latency_ms": 2412,
+      "total_tokens": 298,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-08",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "订单交付延迟两周",
+      "latency_ms": 8581,
+      "total_tokens": 919,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-09",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "受竞争加剧影响，该品牌本季度在当地市场的销量下滑。",
+      "latency_ms": 2673,
+      "total_tokens": 277,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-10",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "公司承认部分服务中心存在维修延迟，并称将增加预约时段。",
+      "latency_ms": 2981,
+      "total_tokens": 339,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-11",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "新建公共充电站已投入运营",
+      "latency_ms": 8554,
+      "total_tokens": 907,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-12",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "公司表示二零一九年的召回已全部完成，不涉及现售车型。",
+      "latency_ms": 5100,
+      "total_tokens": 612,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-13",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "监管部门确认目前未启动调查",
+      "latency_ms": 4800,
+      "total_tokens": 530,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-14",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "车主社区称赞新版导航功能改善了长途出行体验。",
+      "latency_ms": 2936,
+      "total_tokens": 439,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-15",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "供应商宣布扩大电池材料合作，以保障长期供应。",
+      "latency_ms": 2671,
+      "total_tokens": 344,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-16",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "服务升级后相关投诉数量持续下降",
+      "latency_ms": 2411,
+      "total_tokens": 330,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-17",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "加入新的泊车辅助功能",
+      "latency_ms": 2679,
+      "total_tokens": 332,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-18",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "独立审计报告称客户门户未发现数据泄露。",
+      "latency_ms": 3998,
+      "total_tokens": 529,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-19",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "网传召回通知与该企业无关",
+      "latency_ms": 2669,
+      "total_tokens": 331,
+      "used_fallback": false
+    },
+    {
+      "id": "zh-20",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "公司称本季度所有计划交付均如期完成。",
+      "latency_ms": 4532,
+      "total_tokens": 594,
+      "used_fallback": false
+    }
+  ],
+  "strategy": "llm",
+  "dataset": "evaluation\\benchmark_zh_en_v1.jsonl",
+  "estimated_cost": 0.0
+}

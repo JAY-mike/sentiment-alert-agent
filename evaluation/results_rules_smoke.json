@@ -1,0 +1,111 @@
+{
+  "count": 12,
+  "precision": 0.5556,
+  "recall": 1.0,
+  "f1": 0.7143,
+  "risk_level_accuracy": 0.5833,
+  "evidence_citation_rate": 1.0,
+  "average_latency_ms": 0.0,
+  "total_tokens": 0,
+  "predictions": [
+    {
+      "id": "smoke-01",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "Regulator opens safety investigation",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-02",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "Customers report delivery delay",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-03",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "New charging station opens",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-04",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "Company denies fraud rumor",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-05",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "Historic recall completed",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-06",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "Crash reviewed by safety agency",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-07",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "Battery material partnership announced",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-08",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "Customer files repair lawsuit",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-09",
+      "should_alert": false,
+      "risk_level": "low",
+      "evidence": "Drivers praise navigation update",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-10",
+      "should_alert": true,
+      "risk_level": "high",
+      "evidence": "Data breach report under review",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-11",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "Complaint volume declines",
+      "latency_ms": 0,
+      "total_tokens": 0
+    },
+    {
+      "id": "smoke-12",
+      "should_alert": true,
+      "risk_level": "medium",
+      "evidence": "Resolved delivery delay",
+      "latency_ms": 0,
+      "total_tokens": 0
+    }
+  ],
+  "strategy": "rules",
+  "dataset": "evaluation\\smoke.jsonl",
+  "estimated_cost": 0.0
+}

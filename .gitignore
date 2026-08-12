@@ -1,0 +1,21 @@
+# 密钥与配置
+.env
+
+# 虚拟环境
+.venv/
+venv/
+env/
+ENV/
+
+# Python 缓存
+__pycache__/
+.pytest_cache/
+*.py[cod]
+
+# 数据库（运行时状态）
+*.db
+*.sqlite3
+
+# 运行产物
+output/
+tmp/

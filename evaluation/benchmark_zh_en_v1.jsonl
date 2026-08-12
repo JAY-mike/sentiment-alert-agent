@@ -1,0 +1,40 @@
+{"id":"en-01","title":"Regulator opens safety investigation","content":"The transport regulator opened an investigation after drivers reported a steering defect.","should_alert":true,"risk_level":"high","evidence":"opened an investigation"}
+{"id":"en-02","title":"Company announces nationwide recall","content":"The company announced a recall covering 120,000 vehicles because of a battery fault.","should_alert":true,"risk_level":"high","evidence":"announced a recall"}
+{"id":"en-03","title":"Customers file repair lawsuit","content":"Customers filed a lawsuit alleging repeated repair delays and unsafe service practices.","should_alert":true,"risk_level":"high","evidence":"filed a lawsuit"}
+{"id":"en-04","title":"Crash under review","content":"A safety agency is reviewing a crash involving the driver-assistance feature.","should_alert":true,"risk_level":"high","evidence":"reviewing a crash"}
+{"id":"en-05","title":"Potential data breach disclosed","content":"The company is investigating a potential data breach affecting customer contact details.","should_alert":true,"risk_level":"high","evidence":"potential data breach"}
+{"id":"en-06","title":"Fraud allegation reported","content":"A consumer group alleged fraud in sales financing documents and requested a formal inquiry.","should_alert":true,"risk_level":"high","evidence":"alleged fraud"}
+{"id":"en-07","title":"Factory protest blocks deliveries","content":"Workers began a protest outside the factory, delaying outbound vehicle shipments.","should_alert":true,"risk_level":"medium","evidence":"began a protest"}
+{"id":"en-08","title":"Owners report delivery delay","content":"Several owners filed a complaint after a two-week delivery delay.","should_alert":true,"risk_level":"medium","evidence":"filed a complaint"}
+{"id":"en-09","title":"Sales decline in one market","content":"Quarterly sales declined in the regional market as competition intensified.","should_alert":true,"risk_level":"medium","evidence":"sales declined"}
+{"id":"en-10","title":"Service center delay addressed","content":"The company acknowledged a repair delay and said affected bookings will be rescheduled.","should_alert":true,"risk_level":"medium","evidence":"acknowledged a repair delay"}
+{"id":"en-11","title":"Charging partnership expands access","content":"A new partnership will open additional charging stations to local drivers.","should_alert":false,"risk_level":"low","evidence":"open additional charging stations"}
+{"id":"en-12","title":"Historic recall completed","content":"A recall from 2019 was completed and does not affect current vehicles.","should_alert":false,"risk_level":"low","evidence":"was completed"}
+{"id":"en-13","title":"Company denies fraud rumor","content":"The company denied a fraud rumor and regulators confirmed no investigation is open.","should_alert":false,"risk_level":"low","evidence":"no investigation is open"}
+{"id":"en-14","title":"Drivers praise navigation update","content":"Drivers praised the latest navigation update in an owner forum.","should_alert":false,"risk_level":"low","evidence":"praised the latest navigation update"}
+{"id":"en-15","title":"Battery partnership announced","content":"A supplier announced a partnership to expand battery material supply.","should_alert":false,"risk_level":"low","evidence":"expand battery material supply"}
+{"id":"en-16","title":"Complaint volume declines","content":"A consumer report said complaint volume declined after the service update.","should_alert":false,"risk_level":"low","evidence":"complaint volume declined"}
+{"id":"en-17","title":"Routine software update released","content":"The manufacturer released a routine software update with new parking features.","should_alert":false,"risk_level":"low","evidence":"routine software update"}
+{"id":"en-18","title":"Independent audit finds no breach","content":"An independent audit found no data breach in the customer portal.","should_alert":false,"risk_level":"low","evidence":"found no data breach"}
+{"id":"en-19","title":"Recall notice was incorrectly attributed","content":"The regulator said a viral recall notice was unrelated to the company.","should_alert":false,"risk_level":"low","evidence":"was unrelated to the company"}
+{"id":"en-20","title":"Delivery targets met","content":"The company said all scheduled deliveries were completed on time this quarter.","should_alert":false,"risk_level":"low","evidence":"completed on time"}
+{"id":"zh-01","title":"监管部门对转向故障展开调查","content":"多名车主报告转向异常后，监管部门已对该车型展开调查。","should_alert":true,"risk_level":"high","evidence":"展开调查"}
+{"id":"zh-02","title":"企业发布电池问题召回公告","content":"因电池管理系统存在隐患，企业宣布召回十二万辆汽车。","should_alert":true,"risk_level":"high","evidence":"宣布召回"}
+{"id":"zh-03","title":"消费者就维修问题提起诉讼","content":"多名消费者提起诉讼，称车辆长期无法完成维修。","should_alert":true,"risk_level":"high","evidence":"提起诉讼"}
+{"id":"zh-04","title":"辅助驾驶事故接受调查","content":"安全机构正在调查一起涉及辅助驾驶功能的撞车事故。","should_alert":true,"risk_level":"high","evidence":"调查一起涉及辅助驾驶功能的撞车事故"}
+{"id":"zh-05","title":"客户资料疑似数据泄露","content":"公司表示正在核查客户联系信息疑似数据泄露的报告。","should_alert":true,"risk_level":"high","evidence":"疑似数据泄露"}
+{"id":"zh-06","title":"销售欺诈指控引发关注","content":"消费者组织指控销售合同存在欺诈，并要求有关部门调查。","should_alert":true,"risk_level":"high","evidence":"存在欺诈"}
+{"id":"zh-07","title":"工厂外发生员工抗议","content":"员工在工厂外发起抗议，部分零部件运输因此延迟。","should_alert":true,"risk_level":"medium","evidence":"发起抗议"}
+{"id":"zh-08","title":"车主投诉交付延迟","content":"多名车主投诉订单交付延迟两周，客服正在安排处理。","should_alert":true,"risk_level":"medium","evidence":"投诉订单交付延迟两周"}
+{"id":"zh-09","title":"区域销量出现下滑","content":"受竞争加剧影响，该品牌本季度在当地市场的销量下滑。","should_alert":true,"risk_level":"medium","evidence":"销量下滑"}
+{"id":"zh-10","title":"维修排队延迟得到回应","content":"公司承认部分服务中心存在维修延迟，并称将增加预约时段。","should_alert":true,"risk_level":"medium","evidence":"存在维修延迟"}
+{"id":"zh-11","title":"新增充电站投入运营","content":"企业与当地运营商合作，新建公共充电站已投入运营。","should_alert":false,"risk_level":"low","evidence":"公共充电站已投入运营"}
+{"id":"zh-12","title":"历史召回已全部完成","content":"公司表示二零一九年的召回已全部完成，不涉及现售车型。","should_alert":false,"risk_level":"low","evidence":"召回已全部完成"}
+{"id":"zh-13","title":"监管确认未启动调查","content":"针对网络上的欺诈传言，监管部门确认目前未启动调查。","should_alert":false,"risk_level":"low","evidence":"未启动调查"}
+{"id":"zh-14","title":"车主认可新版导航功能","content":"车主社区称赞新版导航功能改善了长途出行体验。","should_alert":false,"risk_level":"low","evidence":"称赞新版导航功能"}
+{"id":"zh-15","title":"供应商扩大电池材料合作","content":"供应商宣布扩大电池材料合作，以保障长期供应。","should_alert":false,"risk_level":"low","evidence":"扩大电池材料合作"}
+{"id":"zh-16","title":"投诉数量持续下降","content":"消费者报告显示，服务升级后相关投诉数量持续下降。","should_alert":false,"risk_level":"low","evidence":"投诉数量持续下降"}
+{"id":"zh-17","title":"常规软件更新发布","content":"厂商发布常规软件更新，加入新的泊车辅助功能。","should_alert":false,"risk_level":"low","evidence":"常规软件更新"}
+{"id":"zh-18","title":"独立审计未发现泄露","content":"独立审计报告称客户门户未发现数据泄露。","should_alert":false,"risk_level":"low","evidence":"未发现数据泄露"}
+{"id":"zh-19","title":"网传召回信息与企业无关","content":"监管部门表示，网传召回通知与该企业无关。","should_alert":false,"risk_level":"low","evidence":"与该企业无关"}
+{"id":"zh-20","title":"季度交付目标如期完成","content":"公司称本季度所有计划交付均如期完成。","should_alert":false,"risk_level":"low","evidence":"均如期完成"}

@@ -1,0 +1,83 @@
+services:
+  app:
+    build: .
+    ports:
+      - "8004:8000"
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: mysql+aiomysql://agent:agent@mysql:3306/agent
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - agent_data:/app/data
+    depends_on:
+      redis:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/ready')"]
+      interval: 10s
+      timeout: 5s
+      retries: 12
+      start_period: 15s
+  worker:
+    build: .
+    command: python -m scripts.run_analysis_worker --consumer worker-1
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: mysql+aiomysql://agent:agent@mysql:3306/agent
+      REDIS_URL: redis://redis:6379/0
+    volumes:
+      - agent_data:/app/data
+    depends_on:
+      redis:
+        condition: service_healthy
+      mysql:
+        condition: service_healthy
+  notification-worker:
+    build: .
+    command: python -m scripts.run_notification_worker
+    env_file:
+      - .env
+    environment:
+      DATABASE_URL: mysql+aiomysql://agent:agent@mysql:3306/agent
+    depends_on:
+      mysql:
+        condition: service_healthy
+  frontend:
+    build: .
+    command: streamlit run frontend/streamlit_app.py --server.address 0.0.0.0 --server.port 8501
+    ports:
+      - "8501:8501"
+    environment:
+      API_BASE_URL: http://app:8000
+    depends_on:
+      app:
+        condition: service_healthy
+  redis:
+    image: redis:7-alpine
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+  mysql:
+    image: mysql:8.4
+    environment:
+      MYSQL_DATABASE: agent
+      MYSQL_USER: agent
+      MYSQL_PASSWORD: agent
+      MYSQL_ROOT_PASSWORD: root
+    volumes:
+      - mysql_data:/var/lib/mysql
+    healthcheck:
+      test: ["CMD", "mysqladmin", "ping", "-h", "localhost", "-uroot", "-proot"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+volumes:
+  agent_data:
+  mysql_data:
