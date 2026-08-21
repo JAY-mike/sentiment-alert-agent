@@ -1,0 +1,58 @@
+# 2GB 云服务器的演示部署：SQLite + API + 邮件 worker。
+# 不包含 MySQL、Redis、Redis Streams 分析 worker；完整部署请使用 docker-compose.yml。
+services:
+  app:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8004:8000"
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+      DATABASE_URL: sqlite+aiosqlite:////app/data/agent.db
+      REDIS_URL: ""
+    volumes:
+      - lite_agent_data:/app/data
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://localhost:8000/ready')"]
+      interval: 15s
+      timeout: 5s
+      retries: 8
+      start_period: 20s
+    mem_limit: 550m
+
+  notification-worker:
+    build: .
+    command: python -m scripts.run_notification_worker
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      APP_ENV: production
+      DATABASE_URL: sqlite+aiosqlite:////app/data/agent.db
+      REDIS_URL: ""
+    volumes:
+      - lite_agent_data:/app/data
+    depends_on:
+      app:
+        condition: service_healthy
+    mem_limit: 300m
+
+  frontend:
+    build: .
+    command: streamlit run frontend/streamlit_app.py --server.address 0.0.0.0 --server.port 8501
+    restart: unless-stopped
+    profiles:
+      - frontend
+    ports:
+      - "127.0.0.1:8501:8501"
+    environment:
+      API_BASE_URL: http://app:8000
+    depends_on:
+      app:
+        condition: service_healthy
+    mem_limit: 350m
+
+volumes:
+  lite_agent_data:
